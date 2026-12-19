@@ -1,0 +1,23 @@
+# Dependencias
+node_modules
+dist
+
+# Privado: claves, negocio, chats, contactos, ventas y sesión de WhatsApp
+.env
+.env.*
+!.env.ejemplo
+negocio.md
+credenciales*
+data/
+*_sessions
+*tokens
+.wwebjs*
+
+# Archivos que se generan solos
+*.log
+*qr.png
+.DS_Store
+
+# Docker todavía no está adaptado al CRM (necesita Node 22 y volúmenes)
+Dockerfile
+.dockerignore
