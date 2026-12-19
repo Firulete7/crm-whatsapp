@@ -20,7 +20,7 @@
     "nodemon": "^3.1.11"
   },
   "author": "",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "private": true,
   "engines": {
     "node": ">=22.13"

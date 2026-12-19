@@ -80,3 +80,7 @@ Chats, contactos, ventas y usuarios quedan en la carpeta `data/`. Para hacer una
 | `EADDRINUSE` | El puerto está ocupado: cerrá la otra copia o cambiá `PORT` en `.env`. |
 | El bot no responde con IA | Revisá `DEEPSEEK_API_KEY` y el saldo de la cuenta. |
 | No aparece el QR o da error 405 | Puede haber que actualizar la versión de WhatsApp Web en `src/app.js`. |
+
+## Licencia
+
+[MIT](LICENSE). Los componentes de terceros (BuilderBot, Baileys y otros) tienen sus propias licencias.
